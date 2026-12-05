@@ -40,12 +40,15 @@ The flow is a LangGraph state graph with five nodes. The conversation state is s
 
 ```bash
 git clone https://github.com/pranavi015/interview-os.git
+git clone https://github.com/pranavi015/interview-os.git
 cd interview-os
 npm install
 ```
 
 Create `.env.local`:
 
+```
+GROQ_API_KEY=your-groq-api-key
 ```
 GROQ_API_KEY=your-groq-api-key
 
